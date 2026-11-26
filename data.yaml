@@ -309,6 +309,16 @@ publications:
     title: "Secondary"
     desc: "Publications where I serve as a contributing author. My involvement in these works typically includes technical discussion, algorithm refinement, or contribution to experiments and writing."
     entries:
+      - title: "DRRLight: Dual Residual-Guided Reinforcement Learning for Phase-Duration Joint Traffic Signal Control"
+        authors: Yang Jiang, Shengnan Guo, Hanyang Chen, Tiankuo Li, Yan Lin, Youfang Lin, Huaiyu Wan
+        desc: "Controls traffic lights with reinforcement learning by jointly deciding which signal phase to show and how long it stays green. It refines rough decisions for both together and rewards each by its own share of the outcome, keeping joint learning stable."
+        tags:
+          - "IEEE TMC"
+          - "2026"
+          - "IF 8.8"
+        links:
+          Paper: "https://ieeexplore.ieee.org/document/11812642"
+
       - title: "Sparse Traffic Accident Risk Forecasting With Spatial-Temporal Knowledge Graphs"
         authors: Shengnan Guo, Yan Lin, Wei Chen, Weiwen Tang, Haochen Lv, Rongzhi Zhou, Junliang Lin, Youfang Lin, Huaiyu Wan
         desc: "Helps cities identify where traffic accidents are most likely, even when past accident records are sparse. It combines road, traffic, weather, and location information to forecast risk at both street and neighborhood levels, supporting earlier warnings and safer travel."
