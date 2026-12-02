@@ -309,6 +309,15 @@ publications:
     title: "Secondary"
     desc: "Publications where I serve as a contributing author. My involvement in these works typically includes technical discussion, algorithm refinement, or contribution to experiments and writing."
     entries:
+      - title: "HRDiff: Structure-Anchored Hierarchical Residual Diffusion for Road-Network-Constrained Trajectory Generation"
+        authors: Junliang Lin, Tonglong Wei, Yan Lin, Shengnan Guo, Huaiyu Wan
+        desc: "Generates realistic vehicle trajectories that follow valid routes on a road network. It first generates the overall route of a trip as a structural anchor, then adds corrections and fine-grained movement along that route, using how roads connect to keep the generated routes continuous."
+        tags:
+          - "AAAI"
+          - "2027"
+          - "CORE A*"
+        links: {}
+
       - title: "DRRLight: Dual Residual-Guided Reinforcement Learning for Phase-Duration Joint Traffic Signal Control"
         authors: Yang Jiang, Shengnan Guo, Hanyang Chen, Tiankuo Li, Yan Lin, Youfang Lin, Huaiyu Wan
         desc: "Controls traffic lights with reinforcement learning by jointly deciding which signal phase to show and how long it stays green. It refines rough decisions for both together and rewards each by its own share of the outcome, keeping joint learning stable."
