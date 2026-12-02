@@ -95,6 +95,7 @@ publications:
           - "EMNLP Findings"
           - "2026"
         links:
+          Paper: "https://aclanthology.org/2026.findings-emnlp.397/"
           Preprint: "https://arxiv.org/abs/2510.09316"
           Code: "https://github.com/ymzhang-cs/prompt-dataset-analysis"
 
@@ -120,6 +121,7 @@ publications:
           - "2026"
           - "CORE A*"
         links:
+          Paper: "https://www.ijcai.org/proceedings/2026/315"
           Preprint: "https://arxiv.org/abs/2603.29837"
           Code: "https://github.com/Logan-Lin/DiSGMM-code"
 
@@ -131,7 +133,8 @@ publications:
           - "IJCAI"
           - "2026"
           - "CORE A*"
-        links: {}
+        links:
+          Paper: "https://www.ijcai.org/proceedings/2026/293"
 
       - id: ripcn
         title: "RIPCN: A Road Impedance Principal Component Network for Probabilistic Traffic Flow Forecasting"
@@ -142,6 +145,7 @@ publications:
           - "2026"
           - "CORE A*"
         links:
+          Paper: "https://dl.acm.org/doi/10.1145/3770854.3780183"
           Preprint: "https://arxiv.org/abs/2512.21685"
 
       - id: trajmamba
@@ -153,6 +157,7 @@ publications:
           - "2025"
           - "CORE A*"
         links:
+          Paper: "https://openreview.net/forum?id=pRYGjhirkY"
           Poster: "https://neurips.cc/virtual/2025/poster/115959"
 
       - id: transfertraj
@@ -164,6 +169,7 @@ publications:
           - "2025"
           - "CORE A*"
         links:
+          Paper: "https://openreview.net/forum?id=XQ87Vo9GIz"
           Oral: "https://neurips.cc/virtual/2025/oral/117509"
           Poster: "https://neurips.cc/virtual/2025/poster/117508"
           Preprint: "https://arxiv.org/abs/2505.12672"
@@ -177,6 +183,7 @@ publications:
           - "2025"
           - "CORE A*"
         links:
+          Paper: "https://openreview.net/forum?id=SJPq1xBPHX"
           Poster: "https://neurips.cc/virtual/2025/poster/117945"
           Preprint: "https://arxiv.org/abs/2410.14281"
 
@@ -346,7 +353,8 @@ publications:
           - "KDD"
           - "2026"
           - "CORE A*"
-        links: {}
+        links:
+          Paper: "https://dl.acm.org/doi/10.1145/3770855.3818063"
 
       - title: "G-VTM: A Multimodal Vision-Trajectory Model for Generalized Vehicle Trajectory Prediction"
         authors: Xinyue Zhang, Letian Gong, Yan Lin, Jinjun Cheng, Junlin Zhang, Guanyu Yao, Shengnan Guo, Youfang Lin, Shaojiang Wang, Huaiyu Wan
@@ -355,7 +363,8 @@ publications:
           - "IJCAI"
           - "2026"
           - "CORE A*"
-        links: {}
+        links:
+          Paper: "https://www.ijcai.org/proceedings/2026/360"
 
       - title: "ForceTraj: Modeling Realistic Intention and Heterogeneous Interactions for Multi-modal Trajectory Prediction"
         authors: Guanyu Yao, Yan Lin, Letian Gong, Xinyue Zhang, Yiwei Shuang, Shengnan Guo, Huaiyu Wan
@@ -375,6 +384,7 @@ publications:
           - "2026"
           - "CORE A*"
         links:
+          Paper: "https://dl.acm.org/doi/10.1145/3770854.3780225"
           Preprint: "https://arxiv.org/abs/2509.00053"
 
       - id: sculptdrug
