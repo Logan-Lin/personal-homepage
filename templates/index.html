@@ -21,15 +21,10 @@
     {% for subsection in data.home.teaching %}
       {% if subsection.title %}<h3 class="subsection-title">{{ subsection.title }}</h3>{% endif %}
       <p class="section-desc">{{ subsection.desc }}</p>
-      {% for item in subsection.resolved_entries %}
+      {% for item in subsection.entries %}
         {% include 'partials/item.html' with heading="h4" %}
       {% endfor %}
     {% endfor %}
-</section>
-
-<section class="section" id="service">
-    <h2 class="section-title">Service</h2>
-    {{ content.service|safe }}
 </section>
 
 {% endblock %}

@@ -40,7 +40,6 @@ func build() error {
 	lookup := buildItemLookup(data)
 	if home, ok := data["home"].(map[string]interface{}); ok {
 		resolveSubsections(home["research"], lookup)
-		resolveSubsections(home["teaching"], lookup)
 	}
 
 	content, err := renderContent(srcContent)
@@ -99,10 +98,7 @@ func build() error {
 		{"pages/activities.html", filepath.Join(outDir, "activities", "index.html"), false},
 	}
 	for _, p := range pages {
-		ctx := pongo2.Context{"data": data, "is_home_page": p.home}
-		if p.home {
-			ctx["content"] = content
-		}
+		ctx := pongo2.Context{"data": data, "is_home_page": p.home, "content": content}
 		if err := render(p.tmpl, p.out, ctx); err != nil {
 			return err
 		}
@@ -171,11 +167,10 @@ func nodeToInterface(n *yaml.Node, parentKey string) interface{} {
 
 var itemPaths = [][]string{
 	{"publications", "primary", "entries"},
+	{"publications", "student", "entries"},
 	{"publications", "secondary", "entries"},
 	{"projects", "primary", "entries"},
 	{"projects", "secondary", "entries"},
-	{"activities", "courses", "entries"},
-	{"activities", "supervision", "entries"},
 	{"activities", "presentations", "entries"},
 }
 

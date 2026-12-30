@@ -8,12 +8,17 @@
     <h2 class="subsection-title">{{ data.publications.primary.title }}</h2>
     {% if data.publications.primary.desc %}<p class="section-desc">{{ data.publications.primary.desc }}</p>{% endif %}
     {% for item in data.publications.primary.entries %}
-      {% include 'partials/item.html' %}
+      {% include 'partials/item.html' with hide_desc=true %}
+    {% endfor %}
+    <h2 class="subsection-title">{{ data.publications.student.title }}</h2>
+    {% if data.publications.student.desc %}<p class="section-desc">{{ data.publications.student.desc }}</p>{% endif %}
+    {% for item in data.publications.student.entries %}
+      {% include 'partials/item.html' with hide_desc=true %}
     {% endfor %}
     <h2 class="subsection-title">{{ data.publications.secondary.title }}</h2>
     {% if data.publications.secondary.desc %}<p class="section-desc">{{ data.publications.secondary.desc }}</p>{% endif %}
     {% for item in data.publications.secondary.entries %}
-      {% include 'partials/item.html' %}
+      {% include 'partials/item.html' with hide_desc=true %}
     {% endfor %}
 
     <p class="footnote">* Equal Contribution</p>

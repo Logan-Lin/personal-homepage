@@ -9,7 +9,7 @@
   {% if item.authors %}
     <p class="item-author">{{ item.authors|safe }}</p>
   {% endif %}
-  {% if item.desc %}
+  {% if item.desc and not hide_desc %}
     <p class="item-desc">{{ item.desc|safe }}</p>
   {% endif %}
 </article>

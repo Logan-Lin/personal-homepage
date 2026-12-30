@@ -2,7 +2,7 @@ site:
   baseUrl: https://www.yanlincs.com
   name: Yan Lin's Homepage
   title: Yan Lin's Homepage
-  description: Yan Lin - Researcher in computer science, specializing in data mining and hobbyist in SysOps and full-stack development
+  description: Yan Lin - Researcher in computer science
   footerText: "Designed and engineered by Yan Lin."
   author: Yan Lin
 
@@ -28,56 +28,84 @@ navigation:
 
 home:
   research:
-    - desc: "Below, I list my established and exploratory research topics, each encompassing a mix of publications, projects, and presentations."
+    - desc: "Below, I present my representative research achievements since I started my Ph.D. in September 2019. All are first-authored or co-first-authored papers published in top international conferences and journals."
 
-    - title: "Trajectory Foundation Models"
-      desc: "Building foundation models for trajectories is one of my established research topics. It aims to create a single model for trajectory data that generalizes across tasks (such as prediction and classification) and across modes of movement (such as vehicles, humans, and vessels), removing the need for a separate model for each."
+    - title: "Spatiotemporal data representation learning"
+      desc: "Traditional spatiotemporal data mining requires a dedicated model for each scenario, which is costly to design and struggles with uneven data distributions and scarce labels. I instead build self-supervised methods that learn general-purpose representations from large-scale unlabeled spatiotemporal data. These representations generalize across scenarios."
       entries:
-        - unite-survey
-        - uvtm
-        - mmtec
         - ctle
+        - mmtec
+        - trajmamba
+        - unite-survey
+
+    - title: "Spatiotemporal data foundation models"
+      desc: "Representation learning methods still need targeted fine-tuning for a specific scenario. I therefore build foundation models for spatiotemporal data that unify diverse scenarios under a generative modeling framework. Once pre-trained, a single foundation model can generalize across scenarios without fine-tuning."
+      entries:
+        - uvtm
         - transfertraj
-
-    - title: "Spatiotemporal Data Mining"
-      desc: "Spatiotemporal data mining is a broader topic that encompasses the above. It covers research on extracting and utilizing patterns from large-scale data with dynamic spatial information (usually relating to transportation)."
-      entries:
-        - disgmm
-        - dot
-        - ripcn
         - plmtrajrec
-        - path-llm
+        - disgmm
 
-    - title: "AI for Materials Science"
-      desc: "AI for materials science is a new research direction I am exploring. The promise is that data mining-driven AI enables discovery of new materials with tailored properties, a non-trivial process in traditional materials design."
+    - title: "Spatiotemporal data inverse design"
+      desc: "Traditional spatiotemporal data mining methods mostly focus on reproducing historical data distributions for prediction, classification, and imputation. I instead explore inverse design methods that generate spatiotemporal data with new distributions tailored to specific needs. For example, the atomic structure of a disordered material is a typical form of spatial structure data, and inverse design can directly generate novel disordered materials with target properties such as optical transparency, opening an AI-driven path to faster, lower-cost materials development."
       entries:
-        - amgenc
+        - dot
         - amden
-        - amden-pncs17
-        - villum-inverse-design
-        - sculptdrug
+        - amgenc
 
   teaching:
+    - desc: "Since the fall semester of 2025, I have been independently teaching undergraduate AI courses and supervising bachelor's and master's semester projects at Aalborg University."
+
     - title: "Course Teaching"
-      desc: "My course teaching follows three core principles: a solid understanding of the subject matter, awareness of students' established experiences and backgrounds, and a problem-based learning style. I then translate these principles into practices, including providing students with tailor-made, blog-style literature that is both professional and intuitive, giving inspirational lectures that connect theory to real-world problems, and offering progressively-arranged hands-on exercises that build practical problem-solving skills."
+      desc: "Through course development and teaching, I strive to distill AI theory and engineering practice into accessible, practical teaching content that sparks students' interest and intrinsic motivation to learn."
       entries:
-        - ai-systems
+        - title: "AI Systems & Infrastructure"
+          tags:
+            - "Aalborg University"
+            - "Fall 2025 - Present"
+          desc: "Bringing AI into real-world applications requires systems engineering and deployment skills, yet Aalborg University previously lacked an undergraduate course covering these topics systematically. I designed and developed this course from scratch, covering the standardized delivery of AI models, the development and packaging of AI systems, and the deployment of scalable, production-ready AI systems on real hardware."
+          links:
+            Literature: https://blog.yanlincs.com/ai-system/
+            Slides: https://github.com/orgs/AI-Systems-Infrastructure/repositories
+
     - title: "Student Supervision"
-      desc: "I am building my supervision experience, supervising Bachelor's and Master's semester projects. My supervision focuses on problem definition, critical thinking about design choices, and delivering convincing conclusions."
+      desc: "Following Aalborg University's problem-based learning (PBL) model, I supervise undergraduate and master's semester projects. I help students shape their proposals, set the technical direction, and see the work through to final assessment."
       entries:
-        - traj-rep-generalization
-        - assess-data-traj
-        - sw6-camera-behind
+        - title: "Trajectory Representation Learning that Generalizes Across Regions, Modes, and Tasks"
+          tags:
+            - "Aalborg University"
+            - "2026"
+          desc: "A Master's semester project on learning trajectory representations that generalize across tasks, geographic regions, and transportation modes, modeling vehicle and vessel trajectories relative to road networks and sea depth contours, while handling their widely varying sampling intervals."
+          links:
+            Proposal: https://github.com/Logan-Lin/traj-rep-generalization/releases/latest/download/main.pdf
+            Slides: https://github.com/Logan-Lin/traj-rep-generalization/releases/latest/download/slides.pdf
+
+        - title: "Assessment of the Data Foundation for Trajectory Machine Learning"
+          tags:
+            - "Aalborg University"
+            - "2026"
+          desc: "A Master's semester project on bringing a data-centric perspective to trajectory machine learning, assessing the quality of training data and developing filtering and augmentation methods to improve model performance on downstream tasks."
+          links:
+            Proposal: https://github.com/Logan-Lin/assess-data-traj/releases/latest/download/main.pdf
+            Slides: https://github.com/Logan-Lin/traj-rep-generalization/releases/latest/download/slides.pdf
+
+        - title: "A Camera That Sees Behind"
+          tags:
+            - "Aalborg University"
+            - "2025 - 2026"
+          desc: "A Bachelor's semester project on developing a computationally lightweight model deployable on embedded devices to remove humans from images or video feeds, serving as a prototype GDPR-compliant monitoring system."
+          links:
+            Proposal: https://github.com/Logan-Lin/camera-sees-behind/releases/latest/download/proposal.pdf
 
 publications:
   primary:
-    title: "Primary"
-    desc: "Publications where I am the first, co-first, or lead student author. For each work, I contribute significantly to some or all of the following: problem formulation, algorithm design, paper drafting and revision, code implementation, and experimental evaluation."
+    title: "First or Co-first Author"
+    desc: "Publications where I am the first or co-first author. For each work, I contribute significantly to some or all of the following: problem formulation, algorithm design, paper drafting and revision, code implementation, and experimental evaluation."
     entries:
       - id: amgenc
         title: "AMGenC: Generating Charge Balanced Amorphous Materials"
         authors: "Yan Lin, Jilin Hu, N. M. Anoop Krishnan, Morten M. Smedskjaer"
-        desc: "Generates atomic structures of disordered materials such as glasses that match desired target properties, and guarantees the generated materials are chemically valid. It is much more efficient than earlier methods that discarded most of the invalid materials they generated to meet this requirement."
+        desc: "An inverse design model for disordered materials that enforces charge balance and chemical validity during generation without sacrificing design performance, avoiding the need to discard large numbers of invalid outputs and greatly improving generation efficiency."
         tags:
           - "NeurIPS"
           - "2026"
@@ -90,7 +118,6 @@ publications:
       - id: prompt-dataset-survey
         title: "A Survey of LLM Prompt Datasets: Taxonomy, Linguistic Patterns, and Practical Uses"
         authors: "Yuanming Zhang*, Yan Lin*, Arijit Khan, Huaiyu Wan"
-        desc: "Surveys 129 public prompt datasets for large language models and organizes them into a unified taxonomy. Identifies the linguistic patterns that set prompts apart from general text, and shows that lightweight features built on these patterns support prompt filtering and domain routing at low cost."
         tags:
           - "EMNLP Findings"
           - "2026"
@@ -102,7 +129,7 @@ publications:
       - id: amden
         title: "Inverse Design of Amorphous Materials with Targeted Properties"
         authors: "Jonas A. Finkler*, Yan Lin*, Tao Du, Jilin Hu, Morten M. Smedskjaer"
-        desc: "Generates atomic structures of disordered materials such as glasses that match desired target properties, and refines them into stable low-energy configurations. Also introduces new datasets of amorphous materials to support this kind of design."
+        desc: "An inverse design model for disordered materials that uses diffusion models to generate atomic structures matching target properties."
         tags:
           - "Advanced Materials"
           - "2026"
@@ -115,7 +142,7 @@ publications:
       - id: disgmm
         title: "DiSGMM: A Method for Time-varying Microscopic Weight Completion on Road Networks"
         authors: Yan Lin, Jilin Hu, Shengnan Guo, Christian S. Jensen, Youfang Lin, Huaiyu Wan
-        desc: "Fills in missing fine-grained, time-varying traffic conditions on road networks, such as travel speeds on individual road segments during specific time periods, when observations are sparse both across segments and within each segment. Estimates the full range of likely conditions for each segment and time rather than a single value."
+        desc: "A probabilistic generative model for traffic state data that represents traffic states as random distributions, effectively addressing their sparsity and uncertainty."
         tags:
           - "IJCAI"
           - "2026"
@@ -127,8 +154,7 @@ publications:
 
       - id: trajar
         title: "TrajAR: Long-Term Trajectory Prediction at Urban Intersections via Multi-scale Interaction Perception"
-        authors: Letian Gong*, Yan Lin*, Xinyue Zhang, YiWei Shuang, Guanyu Yao, Cheng Long, Shengnan Guo, Youfang Lin, Huaiyu Wan
-        desc: "Predicts the future paths of vehicles, cyclists, and pedestrians at city intersections by modeling how they respond to each other, to traffic signals, and to who gives way to whom. It first sketches a rough version of each path so the prediction stays reliable further into the future, then adds detail in stages, which improves accuracy on real intersection data."
+        authors: Letian Gong*, Yan Lin*, Xinyue Zhang, Yiwei Shuang, Guanyu Yao, Cheng Long, Shengnan Guo, Youfang Lin, Huaiyu Wan
         tags:
           - "IJCAI"
           - "2026"
@@ -139,7 +165,6 @@ publications:
       - id: ripcn
         title: "RIPCN: A Road Impedance Principal Component Network for Probabilistic Traffic Flow Forecasting"
         authors: Haochen Lv*, Yan Lin*, Shengnan Guo, Xiaowei Mao, Hong Nie, Letian Gong, Youfang Lin, Huaiyu Wan
-        desc: "Forecasts future traffic flow across a road network while also estimating how uncertain each prediction is, combining transportation theory with learned models to capture how congestion shifts traffic between connected roads over time."
         tags:
           - "KDD"
           - "2026"
@@ -151,7 +176,7 @@ publications:
       - id: trajmamba
         title: "TrajMamba: An Efficient and Semantic-rich Vehicle Trajectory Pre-training Model"
         authors: Yichen Liu*, Yan Lin*, Shengnan Guo, Zeyu Zhou, Youfang Lin, Huaiyu Wan
-        desc: "Learns rich and compact representations of vehicle GPS trajectories that capture both how vehicles move and why they travel. Removes redundant trajectory points and adds travel purpose information from roads and nearby places, improving accuracy and efficiency across downstream tasks."
+        desc: "Uses representation alignment and the efficient Mamba sequence architecture to learn spatiotemporal trajectory representations, greatly improving computational efficiency without compromising comprehensive multimodal fusion."
         tags:
           - "NeurIPS"
           - "2025"
@@ -163,7 +188,7 @@ publications:
       - id: transfertraj
         title: "TransferTraj: A Vehicle Trajectory Learning Model for Region and Task Transferability"
         authors: Tonglong Wei*, Yan Lin*, Zeyu Zhou, Haomin Wen, Jilin Hu, Shengnan Guo, Youfang Lin, Gao Cong, Huaiyu Wan
-        desc: "Pre-trains a vehicle GPS trajectory model in one region and transfers it to other regions and to different tasks without retraining, removing the need to keep separate specialized models. Handles each task by treating it as recovering hidden parts of a trajectory, so one model serves many tasks even with limited data."
+        desc: "A trajectory foundation model that generalizes across regions: pre-trained once in one region, it transfers directly to other regions and tasks without retraining."
         tags:
           - "NeurIPS"
           - "2025"
@@ -177,7 +202,7 @@ publications:
       - id: plmtrajrec
         title: "PLMTrajRec: A Scalable and Generalizable Trajectory Recovery Method with Pre-trained Language Models"
         authors: Tonglong Wei*, Yan Lin*, Youfang Lin, Shengnan Guo, Jilin Hu, Haitao Yuan, Gao Cong, Huaiyu Wan
-        desc: "Recovers the missing points in sparse movement trajectories to restore detailed paths, while needing only a small amount of dense training data and generalizing across trajectories recorded at different sampling rates."
+        desc: "A trajectory foundation model that generalizes across sampling rates. It repurposes pre-trained language models as a backbone for trajectory data, generatively recovering missing points in sparse trajectories."
         tags:
           - "NeurIPS"
           - "2025"
@@ -190,7 +215,7 @@ publications:
       - id: uvtm
         title: "UVTM: Universal Vehicle Trajectory Modeling with ST Feature Domain Generation"
         authors: "Yan Lin, Jilin Hu, Shengnan Guo, Bin Yang, Christian S. Jensen, Youfang Lin, Huaiyu Wan"
-        desc: "A foundational model for vehicle GPS trajectories that is pre-trained once and adapts to many tasks such as travel time estimation, trajectory recovery, and trajectory prediction, instead of maintaining a separate model for each. It stays accurate even when trajectories are sparse or only part of their features are available, by learning to rebuild dense and complete trajectories from incomplete ones."
+        desc: "A universal vehicle trajectory foundation model that adapts to travel time estimation, trajectory recovery, trajectory prediction, and other applications after a single pre-training, while remaining accurate on sparse or incomplete trajectories."
         tags:
           - "IEEE TKDE"
           - "2025"
@@ -203,7 +228,6 @@ publications:
       - id: trajcogn
         title: "TrajCogn: Leveraging LLMs for Cognizing Movement Patterns and Travel Purposes from Trajectories"
         authors: "Zeyu Zhou*, Yan Lin*, Haomin Wen, Shengnan Guo, Jilin Hu, Youfang Lin, Huaiyu Wan"
-        desc: "Adapts large language models to understand movement trajectories so they can recognize how people move and infer the purposes behind their travel. A single model handles a range of trajectory analysis tasks across different settings."
         tags:
           - "IJCAI"
           - "2025"
@@ -215,8 +239,8 @@ publications:
 
       - id: unite-survey
         title: "UniTE: A Survey and Unified Pipeline for Pre-training Spatiotemporal Trajectory Embeddings"
-        authors: "Yan Lin, Zeyu Zhou, Yicheng Liu, Haochen Lv, Haomin Wen, Tianyi Li, Yushuai Li, Christian S. Jensen, Shengnan Guo, Youfang Lin, Huaiyu Wan"
-        desc: "Surveys existing methods for pre-training universal representations of vehicle and human trajectories that apply across different tasks, and brings them together into a single modular framework with shared code, so that new methods can be built, compared, and evaluated on the same basis."
+        authors: "Yan Lin, Zeyu Zhou, Yichen Liu, Haochen Lv, Haomin Wen, Tianyi Li, Yushuai Li, Christian S. Jensen, Shengnan Guo, Youfang Lin, Huaiyu Wan"
+        desc: "Systematically surveys representation learning methods for spatiotemporal trajectories and unifies them into an open-source, modular pipeline."
         tags:
           - "IEEE TKDE"
           - "2025"
@@ -229,7 +253,6 @@ publications:
       - id: path-llm
         title: "Path-LLM: A Multi-Modal Path Representation Learning by Aligning and Fusing with Large Language Models"
         authors: "Yongfu Wei*, Yan Lin*, Hongfan Gao, Ronghui Xu, Sean Bin Yang, Jilin Hu"
-        desc: "Learns representations of paths in a road network by combining the network structure with text that describes physical and regional context, which earlier methods left out. The combined view improves accuracy on tasks such as ranking paths and estimating travel time, including settings with little or no labeled data."
         tags:
           - "WWW"
           - "2025"
@@ -241,7 +264,6 @@ publications:
       - id: dutytte
         title: "DutyTTE: Deciphering Uncertainty in Origin-Destination Travel Time Estimation"
         authors: "Xiaowei Mao*, Yan Lin*, Shengnan Guo, Yubin Chen, Xingyu Xian, Haomin Wen, Qisen Xu, Youfang Lin, Huaiyu Wan"
-        desc: "Estimates the travel time between an origin and a destination and measures how uncertain each prediction is, by first inferring the likely route the trip will follow and then producing reliable confidence intervals that reflect how individual road segments contribute to the overall uncertainty under varying conditions."
         tags:
           - "AAAI"
           - "2025"
@@ -253,7 +275,6 @@ publications:
       - id: mobility-llm
         title: "Mobility-LLM: Learning Visiting Intentions and Travel Preference from Human Mobility Data with Large Language Models"
         authors: "Letian Gong*, Yan Lin*, Xinyue Zhang, Yiwen Lu, Xuedi Han, Yichen Liu, Shengnan Guo, Youfang Lin, Huaiyu Wan"
-        desc: "Analyzes human mobility data such as sequences of visited locations to learn why people visit places and what travel preferences they have, and uses large language models to support tasks like predicting future locations."
         tags:
           - "NeurIPS"
           - "2024"
@@ -265,7 +286,7 @@ publications:
       - id: dot
         title: "Origin-Destination Travel Time Oracle for Map-based Services"
         authors: "Yan Lin, Huaiyu Wan, Jilin Hu, Shengnan Guo, Bin Yang, Christian S. Jensen, Youfang Lin"
-        desc: "Estimates the travel time between an origin and a destination at a given departure time by learning from many past trips that connect the same pair of locations. It first infers a likely route between the two points and then predicts the travel time along it, improving accuracy for map-based navigation services."
+        desc: "An inverse design model for spatiotemporal trajectories that conditions on origin and destination to generate pixelated trajectories with diffusion models, supporting key map-service tasks such as trajectory generation and origin-destination travel time estimation."
         tags:
           - "SIGMOD"
           - "2024"
@@ -278,7 +299,7 @@ publications:
       - id: mmtec
         title: "Pre-training General Trajectory Embeddings with Maximum Multi-view Entropy Coding"
         authors: "Yan Lin, Huaiyu Wan, Shengnan Guo, Jilin Hu, Christian S. Jensen, Youfang Lin"
-        desc: "Pre-trains general-purpose representations of movement trajectories from unlabeled data that capture both travel behavior and spatial and temporal patterns. The learned representations avoid task-specific bias, so they can be reused across many downstream tasks instead of being learned anew for each."
+        desc: "Learns general-purpose representations of spatiotemporal trajectories with minimal task-specific bias, making them broadly reusable across downstream tasks."
         tags:
           - "IEEE TKDE"
           - "2023"
@@ -288,22 +309,10 @@ publications:
           Preprint: "https://arxiv.org/abs/2207.14539"
           Code: "https://github.com/Logan-Lin/MMTEC"
 
-      - id: tale
-        title: "Pre-training Time-Aware Location Embeddings from Spatial-Temporal Trajectories"
-        authors: "Huaiyu Wan, Yan Lin, Shengnan Guo, Youfang Lin"
-        desc: "Learns vector representations of locations from spatial-temporal trajectories that capture not only where places are but also when people visit them, since the time of visit reflects what a place is used for. These time-aware representations are pre-trained without labels and improve a range of downstream location-based prediction tasks."
-        tags:
-          - "IEEE TKDE"
-          - "2022"
-          - "IF 8.9"
-        links:
-          Paper: "https://ieeexplore.ieee.org/abstract/document/9351627"
-          Code: "https://github.com/Logan-Lin/TALE"
-
       - id: ctle
         title: "Pre-training Context and Time Aware Location Embeddings from Spatial-Temporal Trajectories for User Next Location Prediction"
         authors: "Yan Lin, Huaiyu Wan, Shengnan Guo, Youfang Lin"
-        desc: "Pre-trains location representations from human movement trajectories that capture how the meaning of a place changes with its surrounding context and the time of visit. The representations can be shared across different prediction models, making their prediction of a user's next location more accurate."
+        desc: "Learns context- and time-aware representations of spatiotemporal locations, dynamically capturing how a place's meaning changes with its surroundings and the time of visit."
         tags:
           - "AAAI"
           - "2021"
@@ -312,13 +321,36 @@ publications:
           Paper: "https://ojs.aaai.org/index.php/AAAI/article/view/16548"
           Code: "https://github.com/Logan-Lin/CTLE"
 
-  secondary:
-    title: "Secondary"
-    desc: "Publications where I serve as a contributing author. My involvement in these works typically includes technical discussion, algorithm refinement, or contribution to experiments and writing."
+  student:
+    title: "Lead Student Author"
+    desc: "Publications where I am the lead student author, with my advisor as the first author and me as the second author. I contribute significantly to algorithm design, paper drafting and revision, code implementation, and experimental evaluation."
     entries:
+      - id: tale
+        title: "Pre-training Time-Aware Location Embeddings from Spatial-Temporal Trajectories"
+        authors: "Huaiyu Wan, Yan Lin, Shengnan Guo, Youfang Lin"
+        tags:
+          - "IEEE TKDE"
+          - "2022"
+          - "IF 8.9"
+        links:
+          Paper: "https://ieeexplore.ieee.org/abstract/document/9351627"
+          Code: "https://github.com/Logan-Lin/TALE"
+
+  secondary:
+    title: "Contributing Author"
+    desc: "Publications where I serve as a contributing author. My involvement typically includes technical discussion and guidance, algorithm refinement, experimental design, or paper writing."
+    entries:
+      - title: "Generalizable Spatio-Temporal Forecasting Beyond the Closed-World Setting"
+        authors: "Shengnan Guo, Jinjun Cheng, Xiaowei Mao, Jianhao Zhang, Haochen Lv, Yang Jiang, Yiheng Huang, Yan Lin, Youfang Lin, Huaiyu Wan"
+        tags:
+          - "ICLR"
+          - "2027"
+          - "CORE A*"
+        links:
+          Paper: "https://openreview.net/forum?id=NX0xRYJEQf"
+
       - title: "HRDiff: Structure-Anchored Hierarchical Residual Diffusion for Road-Network-Constrained Trajectory Generation"
         authors: Junliang Lin, Tonglong Wei, Yan Lin, Shengnan Guo, Huaiyu Wan
-        desc: "Generates realistic vehicle trajectories that follow valid routes on a road network. It first generates the overall route of a trip as a structural anchor, then adds corrections and fine-grained movement along that route, using how roads connect to keep the generated routes continuous."
         tags:
           - "AAAI"
           - "2027"
@@ -327,7 +359,6 @@ publications:
 
       - title: "DRRLight: Dual Residual-Guided Reinforcement Learning for Phase-Duration Joint Traffic Signal Control"
         authors: Yang Jiang, Shengnan Guo, Hanyang Chen, Tiankuo Li, Yan Lin, Youfang Lin, Huaiyu Wan
-        desc: "Controls traffic lights with reinforcement learning by jointly deciding which signal phase to show and how long it stays green. It refines rough decisions for both together and rewards each by its own share of the outcome, keeping joint learning stable."
         tags:
           - "IEEE TMC"
           - "2026"
@@ -337,7 +368,6 @@ publications:
 
       - title: "Sparse Traffic Accident Risk Forecasting With Spatial-Temporal Knowledge Graphs"
         authors: Shengnan Guo, Yan Lin, Wei Chen, Weiwen Tang, Haochen Lv, Rongzhi Zhou, Junliang Lin, Youfang Lin, Huaiyu Wan
-        desc: "Helps cities identify where traffic accidents are most likely, even when past accident records are sparse. It combines road, traffic, weather, and location information to forecast risk at both street and neighborhood levels, supporting earlier warnings and safer travel."
         tags:
           - "IEEE TKDE"
           - "2026"
@@ -347,8 +377,7 @@ publications:
           Code: "https://github.com/guoshnBJTU/STKGRisk"
 
       - title: "Low-Rank Prior-Induced Consistency Flow Matching for Efficient Traffic Imputation"
-        authors: Xiaowei Mao, Tingrui Wu, YangYawen, Shengnan Guo, Yan Lin, Shilong Zhao, Haochen Lv, Youfang Lin, Huaiyu Wan
-        desc: "Fills in missing values in traffic data by first building a rough estimate from the overall patterns across locations and time in the available observations, then refining that estimate in only two steps, where comparable methods need dozens. This makes it over ten times faster and more accurate, even when most readings are missing."
+        authors: Xiaowei Mao, Tingrui Wu, Yawen Yang, Shengnan Guo, Yan Lin, Shilong Zhao, Haochen Lv, Youfang Lin, Huaiyu Wan
         tags:
           - "KDD"
           - "2026"
@@ -358,7 +387,6 @@ publications:
 
       - title: "G-VTM: A Multimodal Vision-Trajectory Model for Generalized Vehicle Trajectory Prediction"
         authors: Xinyue Zhang, Letian Gong, Yan Lin, Jinjun Cheng, Junlin Zhang, Guanyu Yao, Shengnan Guo, Youfang Lin, Shaojiang Wang, Huaiyu Wan
-        desc: "Predicts the future paths of vehicles at junctions such as intersections and roundabouts, transferring to junctions it has not seen with little or no extra training data. It combines each vehicle's past movements with images showing the road layout and how the surrounding traffic is moving, so predictions draw on the whole scene."
         tags:
           - "IJCAI"
           - "2026"
@@ -368,7 +396,6 @@ publications:
 
       - title: "ForceTraj: Modeling Realistic Intention and Heterogeneous Interactions for Multi-modal Trajectory Prediction"
         authors: Guanyu Yao, Yan Lin, Letian Gong, Xinyue Zhang, Yiwei Shuang, Shengnan Guo, Huaiyu Wan
-        desc: "Predicts the future paths of vehicles for autonomous driving by inferring driver intentions such as lane changes and by modeling how nearby vehicles influence each other. It produces several likely future trajectories rather than a single guess, which improves prediction accuracy on real driving datasets."
         tags:
           - "DASFAA"
           - "2026"
@@ -378,7 +405,6 @@ publications:
 
       - title: "Traj-MLLM: Can Multimodal Large Language Models Reform Trajectory Data Mining?"
         authors: Shuo Liu, Di Yao, Yan Lin, Gao Cong, Jingping Bi
-        desc: "Lets multimodal large language models analyze movement trajectories across different regions and tasks without any training, by turning raw trajectories into combined image and text inputs that keep their spatial and temporal structure. A single setup then handles many trajectory analysis tasks."
         tags:
           - "KDD"
           - "2026"
@@ -390,7 +416,6 @@ publications:
       - id: sculptdrug
         title: "SculptDrug: A Spatial Condition-Aware Bayesian Flow Model for Structure-based Drug Design"
         authors: Qingsong Zhong, Haomin Yu, Yan Lin, Wangmeng Shen, Long Zeng, Jilin Hu
-        desc: "Generates drug molecules that fit a target protein's three-dimensional structure, keeping the molecules shaped to sit within the protein's surface and consistent with both its overall form and fine details. This produces more accurate candidate molecules for structure-based drug discovery."
         tags:
           - "AAAI"
           - "2026"
@@ -401,7 +426,6 @@ publications:
 
       - title: "Spatial-Temporal Feedback Diffusion Guidance for Controlled Traffic Imputation"
         authors: Xiaowei Mao, Huihu Ding, Yan Lin, Tingrui Wu, Shengnan Guo, Dazhuo Qiu, Feiling Fang, Jilin Hu, Huaiyu Wan
-        desc: "Fills in missing values in traffic data by guiding the generation process to stay close to the available observations, adjusting how strongly it follows them for each location and time so that places with few observations are reconstructed more accurately."
         tags:
           - "AAAI"
           - "2026"
@@ -412,7 +436,6 @@ publications:
 
       - title: "DUET: Dual Clustering Enhanced Multivariate Time Series Forecasting"
         authors: "Xiangfei Qiu, Xingjian Wu, Yan Lin, Chenjuan Guo, Jilin Hu, Bin Yang"
-        desc: "Improves forecasting of multivariate time series by adapting to how patterns change over time and by modeling the relationships between the different variables while reducing the influence of noisy ones."
         tags:
           - "KDD"
           - "2025"
@@ -424,7 +447,6 @@ publications:
 
       - title: "Diff-RNTraj: A Structure-aware Diffusion Model for Road Network-constrained Trajectory Generation"
         authors: "Tonglong Wei, Youfang Lin, Shengnan Guo, Yan Lin, Yiheng Huang, Chenyang Xiang, Yuqing Bai, Menglu Ya, Huaiyu Wan"
-        desc: "Generates synthetic vehicle trajectories that stay on real road networks and carry road-level information, helping address the shortage of public trajectory data caused by privacy concerns. Each generated point is tied to a road segment and a moving rate, so the trajectories are realistic and ready for downstream trajectory mining tasks."
         tags:
           - "IEEE TKDE"
           - "2024"
@@ -436,7 +458,6 @@ publications:
 
       - title: "STCDM: Spatio-Temporal Contrastive Diffusion Model for Check-In Sequence Generation"
         authors: "Letian Gong, Shengnan Guo, Yan Lin, Yichen Liu, Erwen Zheng, Yiwei Shuang, Youfang Lin, Jilin Hu, Huaiyu Wan"
-        desc: "Generates realistic synthetic check-in sequences that capture how people move and visit places over time and space, so that researchers can study and build on this kind of data without relying on scarce real records that are limited by privacy concerns."
         tags:
           - "IEEE TKDE"
           - "2024"
@@ -446,7 +467,6 @@ publications:
 
       - title: "Micro-Macro Spatial-Temporal Graph-based Encoder-Decoder for Map-Constrained Trajectory Recovery"
         authors: "Tonglong Wei, Youfang Lin, Yan Lin, Shengnan Guo, Lan Zhang, Huaiyu Wan"
-        desc: "Reconstructs the missing points in sparse GPS trajectories so the recovered paths stay on the road network. It combines the fine details of each individual trip with broader travel patterns shared across many trips to fill in the gaps more accurately."
         tags:
           - "IEEE TKDE"
           - "2024"
@@ -458,7 +478,6 @@ publications:
 
       - title: "Inductive and Adaptive Graph Convolution Networks Equipped with Constraint Task for Spatial-Temporal Traffic Data Kriging"
         authors: "Tonglong Wei, Youfang Lin, Shengnan Guo, Yan Lin, Yiji Zhao, Xiyuan Jin, Zhihao Wu, Huaiyu Wan"
-        desc: "Estimates traffic conditions at locations that have no sensor by learning from the sensors that are available, and handles newly added locations without needing to retrain the model."
         tags:
           - "KBS"
           - "2024"
@@ -468,8 +487,7 @@ publications:
           Code: "https://github.com/wtl52656/IAGCN"
 
       - title: "Spatial-Temporal Cross-View Contrastive Pre-Training for Check-in Sequence Representation Learning"
-        authors: "Letian Gong, Huaiyu Wan, Shengnan Guo, Li Xiucheng, Yan Lin, Erwen Zheng, Tianyi Wang, Zeyu Zhou, Youfang Lin"
-        desc: "Learns general-purpose representations of user check-in sequences from location-based services by jointly capturing where users go and when they go there. The learned representations transfer across different downstream tasks that rely on understanding user mobility."
+        authors: "Letian Gong, Huaiyu Wan, Shengnan Guo, Xiucheng Li, Yan Lin, Erwen Zheng, Tianyi Wang, Zeyu Zhou, Youfang Lin"
         tags:
           - "IEEE TKDE"
           - "2024"
@@ -480,7 +498,6 @@ publications:
 
       - title: "Contrastive Pre-training with Adversarial Perturbations for Check-In Sequence Representation Learning"
         authors: "Letian Gong, Youfang Lin, Shengnan Guo, Yan Lin, Tianyi Wang, Erwen Zheng, Zeyu Zhou, Huaiyu Wan"
-        desc: "Learns general-purpose representations of human check-in sequences that capture spatial and temporal patterns of where people go over time, so the same learned features transfer across many mobility tasks. Removes the need to hand-design how the data is varied during training, giving stronger and more reliable results than task-specific models."
         tags:
           - "AAAI"
           - "2023"
@@ -491,7 +508,6 @@ publications:
 
       - title: "Adversarial Self-Attentive Time-Variant Neural Networks for Multi-Step Time Series Forecasting"
         authors: "Changxia Gao, Ning Zhang, Youru Li, Yan Lin, Huaiyu Wan"
-        desc: "Forecasts many future steps of a time series at once and adapts to how the patterns in the series change over time. A training scheme that judges whether predictions look realistic and follow naturally from the recent input helps keep long-range forecasts accurate."
         tags:
           - "ESWA"
           - "2023"
@@ -501,7 +517,6 @@ publications:
 
       - title: "Multi-scale Adaptive Attention-based Time-Variant Neural Networks for Multi-step Time Series Forecasting"
         authors: "Changxia Gao, Ning Zhang, Youru Li, Yan Lin, Huaiyu Wan"
-        desc: "Forecasts future values of a time series over multiple steps ahead by adapting to how temporal patterns change over time and by capturing patterns that appear at different time scales. Tested on climate and energy consumption data, it gives more accurate forecasts than earlier methods."
         tags:
           - "APIN"
           - "2023"
@@ -511,7 +526,6 @@ publications:
 
       - title: "WITRAN: Water-wave Information Transmission and Recurrent Acceleration Network for Long-range Time Series Forecasting"
         authors: "Yuxin Jia, Youfang Lin, Xinyan Hao, Yan Lin, Shengnan Guo, Huaiyu Wan"
-        desc: "Forecasts time series far into the future by jointly capturing patterns at different time scales and the repeating structure across them. It does this while keeping computation efficient, so it stays fast and accurate even over very long horizons."
         tags:
           - "NeurIPS"
           - "2023"
@@ -534,7 +548,7 @@ projects:
       - title: "Development of <i>OverleafCopilot - Empowering Academic Writing in Overleaf with Large Language Models</i>"
         tags:
           - "Personal Interest Project"
-        desc: "This project aims to develop a Browser extension to seamlessly integrate Large Language Models (such as ChatGPT) into the popular online academic writing platform, Overleaf."
+        desc: "This project aims to develop a browser extension that seamlessly integrates large language models (such as ChatGPT) into the online academic writing platform Overleaf."
         links:
           Home: "https://www.overleafcopilot.com/"
           Install: "https://chromewebstore.google.com/detail/overleaf-copilot/eoadabdpninlhkkbhngoddfjianhlghb"
@@ -555,7 +569,7 @@ projects:
         title: "Research on <i>Inverse Design of Materials Using Diffusion Probabilistic Models</i>"
         tags:
           - "Villum Foundation"
-        desc: "This project focuses on developing diffusion probabilistic models to first understand the relationship between chemistry/structure and material properties, then enable the inverse design of new materials with specific properties."
+        desc: "This project focuses on developing diffusion probabilistic models to first understand the relationship between material composition, structure, and properties, then enable the inverse design of new materials with specific properties."
         links: {}
 
       - title: "Research on <i>Pre-training Representation Learning Methods of Spatial-temporal Trajectory Data for Traffic Prediction</i>"
@@ -571,59 +585,11 @@ projects:
         links: {}
 
 activities:
-  courses:
-    title: "Course Teaching"
-    desc: "University-level courses I teach, covering lectures, literatures, exercises, and exam assessments."
-    entries:
-      - id: ai-systems
-        title: "AI Systems & Infrastructure"
-        tags:
-          - "Aalborg University"
-          - "2025 - 2026"
-        desc: "This course introduces students to streamlined interaction with AI models and systems, as well as implementation and deployment of scalable, production-ready AI systems on real-world infrastructures."
-        links:
-          Literature: https://blog.yanlincs.com/ai-system/
-          Slides: https://github.com/orgs/AI-Systems-Infrastructure/repositories
-
-  supervision:
-    title: "Student Supervision"
-    desc: "Student projects I supervise, covering project proposals, problem definition, design choices, and final delivery."
-    entries:
-      - id: traj-rep-generalization
-        title: "Trajectory Representation Learning that Generalizes Across Regions, Modes, and Tasks"
-        tags:
-          - "Aalborg University"
-          - "2026"
-        desc: "A Master's semester project on learning trajectory representations that generalize across tasks, geographic regions, and transportation modes, modeling vehicle and vessel trajectories relative to road networks and sea depth contours and handling their widely varying sampling intervals."
-        links:
-          Proposal: https://github.com/Logan-Lin/traj-rep-generalization/releases/latest/download/main.pdf
-          Slides: https://github.com/Logan-Lin/traj-rep-generalization/releases/latest/download/slides.pdf
-
-      - id: assess-data-traj
-        title: "Assessment of the Data Foundation for Trajectory Machine Learning"
-        tags:
-          - "Aalborg University"
-          - "2026"
-        desc: "A Master's semester project on bringing a data-centric perspective to trajectory machine learning, assessing the quality of training data and developing filtering and augmentation methods to improve model performance on downstream tasks."
-        links:
-          Proposal: https://github.com/Logan-Lin/assess-data-traj/releases/latest/download/main.pdf
-          Slides: https://github.com/Logan-Lin/traj-rep-generalization/releases/latest/download/slides.pdf
-
-      - id: sw6-camera-behind
-        title: "A Camera That Sees Behind"
-        tags:
-          - "Aalborg University"
-          - "2025 - 2026"
-        desc: "A Bachelor's semester project on developing a computationally lightweight model deployable on embedded devices to remove humans from images or video feeds, serving as a prototype GDPR-compliant monitoring system."
-        links:
-          Proposal: https://github.com/Logan-Lin/camera-sees-behind/releases/latest/download/proposal.pdf
-
   presentations:
     title: "Presentations"
     desc: "Oral presentations, tutorials, and guest lectures delivered at international conferences and universities."
     entries:
-      - id: disgmm-ijcai26
-        title: "DiSGMM: A Method for Time-varying Microscopic Weight Completion on Road Networks"
+      - title: "DiSGMM: A Method for Time-varying Microscopic Weight Completion on Road Networks"
         authors: "Yan Lin, Jilin Hu, Shengnan Guo, Christian S. Jensen, Youfang Lin, Huaiyu Wan"
         tags:
           - "IJCAI"
@@ -632,9 +598,8 @@ activities:
         links:
           Slides: "https://github.com/Logan-Lin/micro-weight-rn-slides/releases/latest/download/main.pdf"
       
-      - id: amden-neurips25-ai4mat
-        title: "AMDEN: Amorphous Materials DEnoising Network"
-        authors: "Jonas A. Finkler*, Yan Lin*, Morten M Smedskjaer, Tao Du, Jilin Hu"
+      - title: "AMDEN: Amorphous Materials DEnoising Network"
+        authors: "Jonas A. Finkler*, Yan Lin*, Morten M. Smedskjaer, Tao Du, Jilin Hu"
         tags:
           - "NeurIPS"
           - "Workshop"
@@ -642,8 +607,7 @@ activities:
         links:
           Paper: "https://openreview.net/forum?id=cEgjPFdLvl"
 
-      - id: amden-pncs17
-        title: "AMDEN: Amorphous Materials DEnoising Network"
+      - title: "AMDEN: Amorphous Materials DEnoising Network"
         authors: "Yan Lin*, Jonas A. Finkler*, Tao Du, Morten M. Smedskjaer, Jilin Hu"
         tags:
           - "PNCS17"
