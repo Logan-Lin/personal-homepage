@@ -22,9 +22,6 @@ navigation:
     - name: GitHub
       url: https://github.com/Logan-Lin
       external: true
-    - name: Google Scholar
-      url: https://scholar.google.com/citations?user=nHMmG2UAAAAJ
-      external: true
 
 home:
   research:
