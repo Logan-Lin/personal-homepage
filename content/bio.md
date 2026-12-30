@@ -5,6 +5,6 @@ I was a Postdoctoral Researcher at Aalborg University from June 2024 to May 2026
 
 **I also apply AI across disciplines.** Through national-level projects, interdisciplinary research projects, university-industry collaborations, and joint cross-disciplinary studies, I bring data mining and AI technologies into transportation, maritime shipping, materials science, and other disciplines to solve their key scientific problems.
 
-**My work has gained broad international recognition.** I have published _39 papers_ in top international conferences and journals, including _23 CORE A* papers_. Of these, _18 are first-authored or co-first-authored_, including _13 CORE A* papers_.
+**My work has gained broad international recognition.** I have published 39 papers in top international conferences and journals, including 23 CORE A* papers. Of these, 18 are first-authored or co-first-authored, including 13 CORE A* papers.
 My work has been cited more than 1,600 times on [Google Scholar](https://scholar.google.com/citations?user=nHMmG2UAAAAJ), with an h-index of 17 and an i10-index of 26.
 
