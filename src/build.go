@@ -166,11 +166,12 @@ func nodeToInterface(n *yaml.Node, parentKey string) interface{} {
 }
 
 var itemPaths = [][]string{
-	{"publications", "primary", "entries"},
+	{"publications", "first_author", "entries"},
+	{"publications", "cofirst_author", "entries"},
 	{"publications", "student", "entries"},
-	{"publications", "secondary", "entries"},
-	{"projects", "primary", "entries"},
-	{"projects", "secondary", "entries"},
+	{"publications", "contributing_author", "entries"},
+	{"projects", "principal_investigator", "entries"},
+	{"projects", "participant", "entries"},
 	{"activities", "presentations", "entries"},
 }
 

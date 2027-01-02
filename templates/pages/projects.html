@@ -5,14 +5,14 @@
 {% block content %}
   <section class="section">
     <h1 class="section-title">Projects</h1>
-    <h2 class="subsection-title">{{ data.projects.primary.title }}</h2>
-    {% if data.projects.primary.desc %}<p class="section-desc">{{ data.projects.primary.desc }}</p>{% endif %}
-    {% for item in data.projects.primary.entries %}
+    <h2 class="subsection-title">{{ data.projects.principal_investigator.title }}</h2>
+    {% if data.projects.principal_investigator.desc %}<p class="section-desc">{{ data.projects.principal_investigator.desc }}</p>{% endif %}
+    {% for item in data.projects.principal_investigator.entries %}
       {% include 'partials/item.html' %}
     {% endfor %}
-    <h2 class="subsection-title">{{ data.projects.secondary.title }}</h2>
-    {% if data.projects.secondary.desc %}<p class="section-desc">{{ data.projects.secondary.desc }}</p>{% endif %}
-    {% for item in data.projects.secondary.entries %}
+    <h2 class="subsection-title">{{ data.projects.participant.title }}</h2>
+    {% if data.projects.participant.desc %}<p class="section-desc">{{ data.projects.participant.desc }}</p>{% endif %}
+    {% for item in data.projects.participant.entries %}
       {% include 'partials/item.html' %}
     {% endfor %}
   </section>

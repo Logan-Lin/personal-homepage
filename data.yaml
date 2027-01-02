@@ -95,9 +95,9 @@ home:
             Proposal: https://github.com/Logan-Lin/camera-sees-behind/releases/latest/download/proposal.pdf
 
 publications:
-  primary:
-    title: "First or Co-first Author"
-    desc: "Publications where I am the first or co-first author. For each work, I contribute significantly to some or all of the following: problem formulation, algorithm design, paper drafting and revision, code implementation, and experimental evaluation."
+  first_author:
+    title: "First Author"
+    desc: "Publications where I am the first author. For each work, I contribute significantly to all of the following: problem formulation, algorithm design, paper drafting and revision, code implementation, and experimental evaluation."
     entries:
       - id: amgenc
         title: "AMGenC: Generating Charge Balanced Amorphous Materials"
@@ -112,6 +112,87 @@ publications:
           Preprint: "https://arxiv.org/abs/2604.27613"
           Code: "https://github.com/Logan-Lin/AMGenC-code"
 
+      - id: disgmm
+        title: "DiSGMM: A Method for Time-varying Microscopic Weight Completion on Road Networks"
+        authors: Yan Lin, Jilin Hu, Shengnan Guo, Christian S. Jensen, Youfang Lin, Huaiyu Wan
+        desc: "A probabilistic generative model for traffic state data that represents traffic states as random distributions, effectively addressing their sparsity and uncertainty."
+        tags:
+          - "IJCAI"
+          - "2026"
+          - "CORE A*"
+        links:
+          Paper: "https://www.ijcai.org/proceedings/2026/315"
+          Preprint: "https://arxiv.org/abs/2603.29837"
+          Code: "https://github.com/Logan-Lin/DiSGMM-code"
+
+      - id: uvtm
+        title: "UVTM: Universal Vehicle Trajectory Modeling with ST Feature Domain Generation"
+        authors: "Yan Lin, Jilin Hu, Shengnan Guo, Bin Yang, Christian S. Jensen, Youfang Lin, Huaiyu Wan"
+        desc: "A universal vehicle trajectory foundation model that adapts to travel time estimation, trajectory recovery, trajectory prediction, and other applications after a single pre-training, while remaining accurate on sparse or incomplete trajectories."
+        tags:
+          - "IEEE TKDE"
+          - "2025"
+          - "IF 11.6"
+        links:
+          Paper: "https://ieeexplore.ieee.org/document/11004614"
+          Preprint: "https://arxiv.org/abs/2402.07232"
+          Code: "https://github.com/Logan-Lin/UVTM"
+
+      - id: unite-survey
+        title: "UniTE: A Survey and Unified Pipeline for Pre-training Spatiotemporal Trajectory Embeddings"
+        authors: "Yan Lin, Zeyu Zhou, Yichen Liu, Haochen Lv, Haomin Wen, Tianyi Li, Yushuai Li, Christian S. Jensen, Shengnan Guo, Youfang Lin, Huaiyu Wan"
+        desc: "Systematically surveys representation learning methods for spatiotemporal trajectories and unifies them into an open-source, modular pipeline."
+        tags:
+          - "IEEE TKDE"
+          - "2025"
+          - "IF 11.6"
+        links:
+          Paper: "https://ieeexplore.ieee.org/document/10818577"
+          Preprint: "https://arxiv.org/abs/2407.12550"
+          Code: "https://github.com/Logan-Lin/UniTE"
+
+      - id: dot
+        title: "Origin-Destination Travel Time Oracle for Map-based Services"
+        authors: "Yan Lin, Huaiyu Wan, Jilin Hu, Shengnan Guo, Bin Yang, Christian S. Jensen, Youfang Lin"
+        desc: "An inverse design model for spatiotemporal trajectories that conditions on origin and destination to generate pixelated trajectories with diffusion models, supporting key map-service tasks such as trajectory generation and origin-destination travel time estimation."
+        tags:
+          - "SIGMOD"
+          - "2024"
+          - "CORE A*"
+        links:
+          Paper: "https://dl.acm.org/doi/10.1145/3617337"
+          Preprint: "https://arxiv.org/abs/2307.03048"
+          Code: "https://github.com/Logan-Lin/DOT"
+
+      - id: mmtec
+        title: "Pre-training General Trajectory Embeddings with Maximum Multi-view Entropy Coding"
+        authors: "Yan Lin, Huaiyu Wan, Shengnan Guo, Jilin Hu, Christian S. Jensen, Youfang Lin"
+        desc: "Learns general-purpose representations of spatiotemporal trajectories with minimal task-specific bias, making them broadly reusable across downstream tasks."
+        tags:
+          - "IEEE TKDE"
+          - "2023"
+          - "IF 8.9"
+        links:
+          Paper: "https://ieeexplore.ieee.org/abstract/document/10375102"
+          Preprint: "https://arxiv.org/abs/2207.14539"
+          Code: "https://github.com/Logan-Lin/MMTEC"
+
+      - id: ctle
+        title: "Pre-training Context and Time Aware Location Embeddings from Spatial-Temporal Trajectories for User Next Location Prediction"
+        authors: "Yan Lin, Huaiyu Wan, Shengnan Guo, Youfang Lin"
+        desc: "Learns context- and time-aware representations of spatiotemporal locations, dynamically capturing how a place's meaning changes with its surroundings and the time of visit."
+        tags:
+          - "AAAI"
+          - "2021"
+          - "CORE A*"
+        links:
+          Paper: "https://ojs.aaai.org/index.php/AAAI/article/view/16548"
+          Code: "https://github.com/Logan-Lin/CTLE"
+
+  cofirst_author:
+    title: "Co-first Author"
+    desc: "Publications where I am a co-first author with equal contribution. For each work, I contribute significantly to some or all of the following: problem formulation, algorithm design, paper drafting and revision, code implementation, and experimental evaluation."
+    entries:
       - id: prompt-dataset-survey
         title: "A Survey of LLM Prompt Datasets: Taxonomy, Linguistic Patterns, and Practical Uses"
         authors: "Yuanming Zhang*, Yan Lin*, Arijit Khan, Huaiyu Wan"
@@ -135,19 +216,6 @@ publications:
           Paper: "https://doi.org/10.1002/adma.202522493"
           Preprint: "https://arxiv.org/abs/2509.13916"
           Code: "https://github.com/Logan-Lin/AMDEN-code"
-
-      - id: disgmm
-        title: "DiSGMM: A Method for Time-varying Microscopic Weight Completion on Road Networks"
-        authors: Yan Lin, Jilin Hu, Shengnan Guo, Christian S. Jensen, Youfang Lin, Huaiyu Wan
-        desc: "A probabilistic generative model for traffic state data that represents traffic states as random distributions, effectively addressing their sparsity and uncertainty."
-        tags:
-          - "IJCAI"
-          - "2026"
-          - "CORE A*"
-        links:
-          Paper: "https://www.ijcai.org/proceedings/2026/315"
-          Preprint: "https://arxiv.org/abs/2603.29837"
-          Code: "https://github.com/Logan-Lin/DiSGMM-code"
 
       - id: trajar
         title: "TrajAR: Long-Term Trajectory Prediction at Urban Intersections via Multi-scale Interaction Perception"
@@ -209,19 +277,6 @@ publications:
           Poster: "https://neurips.cc/virtual/2025/poster/117945"
           Preprint: "https://arxiv.org/abs/2410.14281"
 
-      - id: uvtm
-        title: "UVTM: Universal Vehicle Trajectory Modeling with ST Feature Domain Generation"
-        authors: "Yan Lin, Jilin Hu, Shengnan Guo, Bin Yang, Christian S. Jensen, Youfang Lin, Huaiyu Wan"
-        desc: "A universal vehicle trajectory foundation model that adapts to travel time estimation, trajectory recovery, trajectory prediction, and other applications after a single pre-training, while remaining accurate on sparse or incomplete trajectories."
-        tags:
-          - "IEEE TKDE"
-          - "2025"
-          - "IF 11.6"
-        links:
-          Paper: "https://ieeexplore.ieee.org/document/11004614"
-          Preprint: "https://arxiv.org/abs/2402.07232"
-          Code: "https://github.com/Logan-Lin/UVTM"
-
       - id: trajcogn
         title: "TrajCogn: Leveraging LLMs for Cognizing Movement Patterns and Travel Purposes from Trajectories"
         authors: "Zeyu Zhou*, Yan Lin*, Haomin Wen, Shengnan Guo, Jilin Hu, Youfang Lin, Huaiyu Wan"
@@ -233,19 +288,6 @@ publications:
           Paper: https://www.ijcai.org/proceedings/2025/411
           Preprint: "https://arxiv.org/abs/2405.12459"
           Code: "https://github.com/Zeru19/PLM4Traj"
-
-      - id: unite-survey
-        title: "UniTE: A Survey and Unified Pipeline for Pre-training Spatiotemporal Trajectory Embeddings"
-        authors: "Yan Lin, Zeyu Zhou, Yichen Liu, Haochen Lv, Haomin Wen, Tianyi Li, Yushuai Li, Christian S. Jensen, Shengnan Guo, Youfang Lin, Huaiyu Wan"
-        desc: "Systematically surveys representation learning methods for spatiotemporal trajectories and unifies them into an open-source, modular pipeline."
-        tags:
-          - "IEEE TKDE"
-          - "2025"
-          - "IF 11.6"
-        links:
-          Paper: "https://ieeexplore.ieee.org/document/10818577"
-          Preprint: "https://arxiv.org/abs/2407.12550"
-          Code: "https://github.com/Logan-Lin/UniTE"
 
       - id: path-llm
         title: "Path-LLM: A Multi-Modal Path Representation Learning by Aligning and Fusing with Large Language Models"
@@ -280,44 +322,6 @@ publications:
           Paper: "https://openreview.net/forum?id=0feJEykDRx"
           Poster: "https://neurips.cc/virtual/2024/poster/96914"
 
-      - id: dot
-        title: "Origin-Destination Travel Time Oracle for Map-based Services"
-        authors: "Yan Lin, Huaiyu Wan, Jilin Hu, Shengnan Guo, Bin Yang, Christian S. Jensen, Youfang Lin"
-        desc: "An inverse design model for spatiotemporal trajectories that conditions on origin and destination to generate pixelated trajectories with diffusion models, supporting key map-service tasks such as trajectory generation and origin-destination travel time estimation."
-        tags:
-          - "SIGMOD"
-          - "2024"
-          - "CORE A*"
-        links:
-          Paper: "https://dl.acm.org/doi/10.1145/3617337"
-          Preprint: "https://arxiv.org/abs/2307.03048"
-          Code: "https://github.com/Logan-Lin/DOT"
-
-      - id: mmtec
-        title: "Pre-training General Trajectory Embeddings with Maximum Multi-view Entropy Coding"
-        authors: "Yan Lin, Huaiyu Wan, Shengnan Guo, Jilin Hu, Christian S. Jensen, Youfang Lin"
-        desc: "Learns general-purpose representations of spatiotemporal trajectories with minimal task-specific bias, making them broadly reusable across downstream tasks."
-        tags:
-          - "IEEE TKDE"
-          - "2023"
-          - "IF 8.9"
-        links:
-          Paper: "https://ieeexplore.ieee.org/abstract/document/10375102"
-          Preprint: "https://arxiv.org/abs/2207.14539"
-          Code: "https://github.com/Logan-Lin/MMTEC"
-
-      - id: ctle
-        title: "Pre-training Context and Time Aware Location Embeddings from Spatial-Temporal Trajectories for User Next Location Prediction"
-        authors: "Yan Lin, Huaiyu Wan, Shengnan Guo, Youfang Lin"
-        desc: "Learns context- and time-aware representations of spatiotemporal locations, dynamically capturing how a place's meaning changes with its surroundings and the time of visit."
-        tags:
-          - "AAAI"
-          - "2021"
-          - "CORE A*"
-        links:
-          Paper: "https://ojs.aaai.org/index.php/AAAI/article/view/16548"
-          Code: "https://github.com/Logan-Lin/CTLE"
-
   student:
     title: "Lead Student Author"
     desc: "Publications where I am the lead student author, with my advisor as the first author and me as the second author. I contribute significantly to algorithm design, paper drafting and revision, code implementation, and experimental evaluation."
@@ -333,7 +337,7 @@ publications:
           Paper: "https://ieeexplore.ieee.org/abstract/document/9351627"
           Code: "https://github.com/Logan-Lin/TALE"
 
-  secondary:
+  contributing_author:
     title: "Contributing Author"
     desc: "Publications where I serve as a contributing author. My involvement typically includes technical discussion and guidance, algorithm refinement, experimental design, or paper writing."
     entries:
@@ -532,7 +536,7 @@ publications:
           Code: "https://github.com/Water2sea/WITRAN"
 
 projects:
-  primary:
+  principal_investigator:
     title: "Principal Investigator"
     desc: "Projects where I serve as the principal investigator or lead developer, responsible for the overall research direction, system design, and implementation."
     entries:
@@ -558,7 +562,7 @@ projects:
           Website: "https://www.promptgenius.site/"
           Code: "https://github.com/wenhaomin/ChatGPT-PromptGenius"
 
-  secondary:
+  participant:
     title: "Participant"
     desc: "Projects where I participate as a key researcher, contributing to specific aspects such as model development, data analysis, or experimental design."
     entries:

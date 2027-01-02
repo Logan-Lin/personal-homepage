@@ -5,9 +5,14 @@
 {% block content %}
   <section class="section">
     <h1 class="section-title">Publications</h1>
-    <h2 class="subsection-title">{{ data.publications.primary.title }}</h2>
-    {% if data.publications.primary.desc %}<p class="section-desc">{{ data.publications.primary.desc }}</p>{% endif %}
-    {% for item in data.publications.primary.entries %}
+    <h2 class="subsection-title">{{ data.publications.first_author.title }}</h2>
+    {% if data.publications.first_author.desc %}<p class="section-desc">{{ data.publications.first_author.desc }}</p>{% endif %}
+    {% for item in data.publications.first_author.entries %}
+      {% include 'partials/item.html' with hide_desc=true %}
+    {% endfor %}
+    <h2 class="subsection-title">{{ data.publications.cofirst_author.title }}</h2>
+    {% if data.publications.cofirst_author.desc %}<p class="section-desc">{{ data.publications.cofirst_author.desc }}</p>{% endif %}
+    {% for item in data.publications.cofirst_author.entries %}
       {% include 'partials/item.html' with hide_desc=true %}
     {% endfor %}
     <h2 class="subsection-title">{{ data.publications.student.title }}</h2>
@@ -15,9 +20,9 @@
     {% for item in data.publications.student.entries %}
       {% include 'partials/item.html' with hide_desc=true %}
     {% endfor %}
-    <h2 class="subsection-title">{{ data.publications.secondary.title }}</h2>
-    {% if data.publications.secondary.desc %}<p class="section-desc">{{ data.publications.secondary.desc }}</p>{% endif %}
-    {% for item in data.publications.secondary.entries %}
+    <h2 class="subsection-title">{{ data.publications.contributing_author.title }}</h2>
+    {% if data.publications.contributing_author.desc %}<p class="section-desc">{{ data.publications.contributing_author.desc }}</p>{% endif %}
+    {% for item in data.publications.contributing_author.entries %}
       {% include 'partials/item.html' with hide_desc=true %}
     {% endfor %}
 
